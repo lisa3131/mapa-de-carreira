@@ -1,0 +1,188 @@
+{
+  "seo": {
+    "title": "Miriam Lizeth | Mapa de Carreira",
+    "description": "Mapa de carreira de Miriam Lizeth Limachi Callisaya, estudante de desenvolvimento de sistemas e UX/UI.",
+    "author": "Miriam Lizeth",
+    "canonicalUrl": "https://github.com/lisa3131"
+  },
+
+  "profile": {
+    "name": "Miriam Lizeth Limachi Callisaya",
+    "headline": "Desenvolvedora Web • UX/UI Designer • Analista de Sistemas",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto profissional de Miriam Lizeth",
+    "summary": "Sou estudante de Análise e Desenvolvimento de Sistemas apaixonada por tecnologia, acessibilidade e design. Tenho experiência com HTML, CSS, JavaScript, React.js, Node.js e UI/UX utilizando Figma e Canva. Meu objetivo é crescer como desenvolvedora web e criar soluções digitais inclusivas e modernas.",
+    "cvUrl": "assets/docs/curriculoMiriam.pdf"
+  },
+
+  "contacts": [
+    {
+      "label": "miriamliz3thlc@gmail.com",
+      "url": "mailto:miriamliz3thlc@gmail.com"
+    },
+    {
+      "label": "LinkedIn.com/in/miriam-lizeth",
+      "url": "https://www.linkedin.com/in/miriam-lizeth/"
+    },
+    {
+      "label": "Github.com/lisa3131",
+      "url": "https://github.com/lisa3131"
+    }
+  ],
+
+  "careerSteps": [
+    {
+      "title": "Desenvolvedora Front-End Júnior",
+      "description": "Aprofundar meus conhecimentos em interfaces modernas, acessibilidade e desenvolvimento responsivo para criar experiências digitais intuitivas.",
+      "softSkills": [
+        "Criatividade para propor soluções visuais.",
+        "Comunicação em equipe e colaboração.",
+        "Organização e aprendizado contínuo."
+      ],
+      "roadmap": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "React.js",
+        "Acessibilidade Web"
+      ]
+    },
+    {
+      "title": "Desenvolvedora Full Stack",
+      "description": "Expandir habilidades em back-end, APIs e banco de dados para desenvolver aplicações completas e escaláveis.",
+      "softSkills": [
+        "Resolução de problemas.",
+        "Autonomia em projetos.",
+        "Pensamento analítico."
+      ],
+      "roadmap": [
+        "Node.js",
+        "Banco de Dados",
+        "Git/GitHub",
+        "Testes"
+      ]
+    },
+    {
+      "title": "Especialista em UX/UI e Tecnologia Inclusiva",
+      "description": "Unir design e programação para criar produtos acessíveis que gerem impacto social positivo.",
+      "softSkills": [
+        "Empatia com usuários.",
+        "Liderança colaborativa.",
+        "Visão estratégica."
+      ],
+      "roadmap": [
+        "UI/UX",
+        "Figma Avançado",
+        "Design Systems",
+        "Acessibilidade Digital",
+        "Arquitetura Front-End"
+      ]
+    },
+    {
+  "title": "Técnico em Análise e Desenvolvimento de Sistemas",
+  "description": "Senac Lapa Tito",
+  "softSkills": [
+    "Conclusão do curso técnico."
+  ],
+  "roadmap": [
+    "Lógica de Programação",
+    "Banco de Dados",
+    "JavaScript"
+  ]
+},
+{
+  "title": "ProProfissão - Programação e Desenvolvimento de Sistemas",
+  "description": "Instituto PROA",
+  "softSkills": [
+    "Desenvolvimento profissional."
+  ],
+  "roadmap": [
+    "Front-End",
+    "Back-End",
+    "Projetos"
+  ]
+},
+{
+  "title": "Projeto Help2See",
+  "description": "Projeto focado em acessibilidade digital para pessoas com deficiência visual.",
+  "softSkills": [
+    "Empatia",
+    "UX/UI",
+    "Trabalho em equipe"
+  ],
+  "roadmap": [
+    "Acessibilidade",
+    "Figma",
+    "Desenvolvimento Web"
+  ]
+}
+  ],
+
+  "skillGroups": [
+    {
+      "title": "Front-End",
+      "skills": [
+        {
+          "name": "HTML/CSS",
+          "level": 82
+        },
+        {
+          "name": "JavaScript",
+          "level": 70
+        },
+        {
+          "name": "React.js",
+          "level": 65
+        }
+      ]
+    },
+    {
+      "title": "Back-End",
+      "skills": [
+        {
+          "name": "Python",
+          "level": 70
+        },
+        {
+          "name": "MySQL",
+          "level": 65
+        },
+        {
+          "name": "Node.js",
+          "level": 65
+        }
+      ]
+    },
+    {
+      "title": "Design",
+      "skills": [
+        {
+          "name": "Figma",
+          "level": 85
+        },
+        {
+          "name": "Canva",
+          "level": 90
+        }
+      ]
+    }
+  ],
+
+  "otherSkills": [
+    "UI Design",
+    "Comunicação",
+    "Atendimento ao cliente",
+    "UI/UX",
+    "Acessibilidade",
+    "Trabalho em equipe"
+  ],
+
+  "languages": [
+    {
+      "name": "Português"
+    },
+    {
+      "name": "Espanhol"
+    }
+  ]
+}
